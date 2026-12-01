@@ -16,7 +16,7 @@ Haftada ~5–6 saatle toplam yaklaşık 3–4 ay. Aşamalar uzayabilir, sorun de
 - [x] Anahtar toplama ve kapı açma
 - [x] Basit düşman ve can sistemi
 - [x] Ekransız (headless) çalışma modu
-- [ ] İlk pytest testleri
+- [x] İlk pytest testleri
 
 ## Aşama 2: Bugları gizlemek ve oyunu AI'a açmak (1–2 hafta)
 - [ ] 10–15 bug yerleştirildi ve `planted_bugs.md` dosyasına yazıldı

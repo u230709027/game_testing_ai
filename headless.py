@@ -1,6 +1,7 @@
 import random
 from game import Game
 
+
 MOVES = [(-1, 0), (1, 0), (0, -1), (0, 1)]
 
 game = Game("maps/level1.txt")
