@@ -21,7 +21,7 @@ Haftada ~5–6 saatle toplam yaklaşık 3–4 ay. Aşamalar uzayabilir, sorun de
 ## Aşama 2: Bugları gizlemek ve oyunu AI'a açmak (1–2 hafta)
 - [ ] 10–15 bug yerleştirildi ve `planted_bugs.md` dosyasına yazıldı
 - [ ] Gymnasium ortamı: gözlem, aksiyon, ödül, `reset`/`step`
-- [ ] Seed ile tekrarlanabilirlik
+- [x] Seed ile tekrarlanabilirlik
 
 ## Aşama 3: Kontrol katmanı + rastgele ajan (1–2 hafta)
 - [ ] Invariant kuralları (ör. can < 0 olamaz, oyuncu duvarda olamaz)
